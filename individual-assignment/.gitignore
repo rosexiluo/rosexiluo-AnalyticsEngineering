@@ -1,0 +1,38 @@
+# Generated data
+data/
+library_data_*/
+data_dictionary.md
+library_data_generator*.ipynb
+*.csv
+*.parquet
+
+# Database files
+database/
+*.duckdb*
+*.db
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Tableau files
+*.twb
+*.twbx
+*.hyper
+
+# Private documents
+private-notes/
+*.docx
+*.pdf
+*.xlsx
+*.zip
+
+# Local configuration
+.env
+.vscode/
+.DS_Store
+Thumbs.db
