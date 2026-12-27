@@ -1,0 +1,22 @@
+"""Settings for the community library pipeline."""
+
+from pathlib import Path
+
+# Locate the project using this file, wherever the project is saved.
+PROJECT_DIR = Path(__file__).resolve().parent
+
+# Source files, Tableau exports and the local DuckDB database.
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+EXPORT_DIR = PROJECT_DIR / "data" / "exports"
+DATABASE_PATH = PROJECT_DIR / "database" / "library.duckdb"
+
+# Map each dataset name to its input CSV.
+RAW_FILES = {
+    "branches": RAW_DIR / "branches.csv",
+    "members": RAW_DIR / "members.csv",
+    "items": RAW_DIR / "items.csv",
+    "loans": RAW_DIR / "loans.csv",
+}
+
+# Give each dataset a matching Bronze table.
+BRONZE_TABLES = {name: f"bronze_{name}" for name in RAW_FILES}
