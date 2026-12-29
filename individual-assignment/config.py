@@ -20,3 +20,6 @@ RAW_FILES = {
 
 # Give each dataset a matching Bronze table.
 BRONZE_TABLES = {name: f"bronze_{name}" for name in RAW_FILES}
+
+# Silver table names
+SILVER_TABLES = {name: f"silver_{name}" for name in RAW_FILES}
