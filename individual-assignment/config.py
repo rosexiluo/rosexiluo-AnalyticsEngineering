@@ -26,3 +26,10 @@ SILVER_TABLES = {name: f"silver_{name}" for name in RAW_FILES}
 
 # Enriched Silver table
 ENRICHED_TABLE = "silver_loans_enriched"
+
+# Gold table names
+GOLD_TABLES = {
+    "borrowing_activity": "gold_borrowing_activity",
+    "return_performance": "gold_return_performance",
+    "member_behaviour": "gold_member_behaviour"
+}
